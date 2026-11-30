@@ -1,7 +1,7 @@
 <?php
 /**
  * Nexisco Network — Footer
- * Newsletter (CASL consent) + business block + trust badges + link columns
+ * Business block + trust badges + link columns
  */
 ?>
 
@@ -27,53 +27,6 @@
   <div class="bg-grid" style="position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0.6" aria-hidden="true"></div>
 
   <div class="relative z-10">
-
-    <!-- ── Newsletter Strip ─────────────────────────────────── -->
-    <div style="border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle)">
-      <div class="container-wide py-10">
-        <div class="grid md:grid-cols-2 gap-8 items-start">
-          <div>
-            <h3 class="text-lg font-semibold mb-1">Grow with us</h3>
-            <p class="text-sm" style="color:var(--text-secondary)">
-              Web, marketing, and ecommerce insights — straight to your inbox. No spam; unsubscribe anytime.
-            </p>
-          </div>
-
-          <?php if (newsletter_available()): /* double opt-in needs the database and email */ ?>
-          <form data-newsletter-form class="w-full md:max-w-[520px] md:ml-auto" novalidate>
-            <?= csrf_field() ?>
-            <!-- Honeypot -->
-            <input type="text" name="website" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <input type="hidden" name="casl_consent" value="1">
-
-            <div class="flex flex-col sm:flex-row gap-3">
-              <div class="flex-1 min-w-0">
-                <label for="newsletter-email" class="sr-only">Email address</label>
-                <input type="email" id="newsletter-email" name="email"
-                       class="form-input"
-                       placeholder="you@company.com"
-                       required autocomplete="email">
-              </div>
-              <button type="submit" class="btn btn-primary whitespace-nowrap">Subscribe</button>
-            </div>
-
-            <p class="text-xs mt-3" style="color:var(--text-tertiary)">
-              By subscribing you expressly consent to receive commercial electronic messages from
-              <?= e(business('legal_name')) ?> We'll email you a link to confirm first. You may unsubscribe at any time.
-              <a href="/privacy" class="underline hover:text-slate-900">Privacy Policy</a>.
-            </p>
-            <p data-form-msg class="text-sm mt-2" aria-live="polite"></p>
-          </form>
-          <?php else: ?>
-          <p class="text-sm w-full md:max-w-[520px] md:ml-auto" style="color:var(--text-secondary)">
-            To get these updates by email, write to
-            <a href="<?= e(business_mailto() . '?subject=Subscribe') ?>" class="underline hover:text-slate-900"><?= e(business('email')) ?></a>
-            with “Subscribe” in the subject.
-          </p>
-          <?php endif; ?>
-        </div>
-      </div>
-    </div>
 
     <!-- ── Main Footer Grid ─────────────────────────────────── -->
     <div class="container-wide py-16">
@@ -134,6 +87,9 @@
           <ul class="space-y-2.5 text-sm" style="color:var(--text-secondary)">
             <li><a href="/about"         class="hover:text-slate-900 transition-colors">About Us</a></li>
             <li><a href="/pricing"       class="hover:text-slate-900 transition-colors">Pricing</a></li>
+            <?php if (work_available()): /* shown only when data/work.php has real, client-approved entries */ ?>
+            <li><a href="/work"          class="hover:text-slate-900 transition-colors">Our Work</a></li>
+            <?php endif; ?>
             <li><a href="/partners"      class="hover:text-slate-900 transition-colors">Partner Program</a></li>
             <li><a href="/faq"           class="hover:text-slate-900 transition-colors">FAQ</a></li>
             <li><a href="/contact"       class="hover:text-slate-900 transition-colors">Contact</a></li>
@@ -151,6 +107,8 @@
             <li><a href="/cookie-policy"       class="hover:text-slate-900 transition-colors">Cookie Policy</a></li>
             <li><a href="/disclaimer"          class="hover:text-slate-900 transition-colors">Disclaimer</a></li>
             <li><a href="/opt-in-opt-out"      class="hover:text-slate-900 transition-colors">Opt-In / Opt-Out</a></li>
+            <?php /* Required by Google's third-party policy for anyone who manages Google Ads for clients. Do not remove. */ ?>
+            <li><a href="https://support.google.com/adspolicy/answer/9457109" rel="noopener" target="_blank" class="hover:text-slate-900 transition-colors">Working with a third party (Google&rsquo;s guide)</a></li>
           </ul>
         </div>
       </div>

@@ -130,13 +130,12 @@ if (!$sent) {
     json_response([
         'success' => true,
         'message' => "Thanks {$name} — we've saved your message. If you haven't heard from us "
-                   . business('response_time') . ' during business hours (' . business('hours') . '), please email '
+                   . business('response_time') . ', please email '
                    . business('email') . ' or call ' . business('phone') . '.',
     ]);
 }
 
 json_response([
     'success' => true,
-    'message' => "Thanks {$name}! We received your message and will reply " . business('response_time')
-               . ' during business hours (' . business('hours') . ').',
+    'message' => "Thanks {$name}! We received your message and will reply " . business('response_time') . '.',
 ]);

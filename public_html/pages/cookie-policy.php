@@ -3,7 +3,7 @@ require_once __DIR__ . '/../includes/helpers.php';
 $page_title       = 'Cookie Policy | Nexisco Network';
 $page_description = 'How Nexisco Network, an ' . business('positioning') . ', uses cookies on nexisconetwork.ca — the one strictly necessary session cookie it sets today, how any future analytics cookies would be handled, and your choices.';
 $page_canonical   = 'https://nexisconetwork.ca/cookie-policy';
-$last_updated     = 'October 20, 2026';
+$last_updated     = 'December 1, 2026';
 $privacy_contact  = business('privacy_contact');
 $privacy_email    = $privacy_contact['email'];
 require_once __DIR__ . '/../partials/head.php';
@@ -47,7 +47,7 @@ require_once __DIR__ . '/../partials/navbar.php';
       <p>We do not currently set any functional or preference cookies. If we introduce them — for example, to remember a setting you choose during your visit — we will list them in the table below and ask for your consent before setting them where the law requires it. They would not be used to track you across other websites.</p>
 
       <h3>3.3 Analytics / Performance</h3>
-      <p>We do not use an analytics tool today, so no analytics cookies are set. If we enable one (such as Google Analytics), its cookies would help us understand how visitors interact with the site — which pages are most useful and where people encounter friction — using aggregated statistics. The information would be used to improve the site and not to identify you personally or to build advertising profiles. Before enabling it, we will add its cookies to the table below and ask for your consent before setting them where the law requires it.</p>
+      <p>We have not added an analytics tool of our own, and no analytics cookies are set today. Our hosting provider, GoDaddy, loads its own traffic-measurement script on the pages it hosts; when we last checked (December 1, 2026) it set no cookies on this site. If we enable one (such as Google Analytics), its cookies would help us understand how visitors interact with the site — which pages are most useful and where people encounter friction — using aggregated statistics. The information would be used to improve the site and not to identify you personally or to build advertising profiles. Before enabling it, we will add its cookies to the table below and ask for your consent before setting them where the law requires it.</p>
 
       <h2>4. Cookies We Currently Use</h2>
       <p>The table below lists the cookies this site sets today. If we add a cookie or change a cookie's name or duration, we will update this table.</p>

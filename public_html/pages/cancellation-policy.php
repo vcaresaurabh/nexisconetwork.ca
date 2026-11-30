@@ -3,7 +3,7 @@ require_once __DIR__ . '/../includes/helpers.php';
 $page_title       = 'Cancellation Policy | Nexisco Network';
 $page_description = 'How to cancel a project engagement or monthly retainer with Nexisco Network, an ' . business('positioning') . '. Notice periods, fees for work in progress, deposits, and how cancellation relates to refunds.';
 $page_canonical   = 'https://nexisconetwork.ca/cancellation-policy';
-$last_updated     = 'October 20, 2026';
+$last_updated     = 'December 1, 2026';
 require_once __DIR__ . '/../partials/head.php';
 require_once __DIR__ . '/../partials/navbar.php';
 ?>
@@ -49,7 +49,7 @@ require_once __DIR__ . '/../partials/navbar.php';
         <li><strong>Notice period.</strong> Either party may cancel a monthly plan or retainer by giving at least <?= e(business('cancellation_notice')) ?>' written notice. Your plan or retainer remains active, and fees remain payable, through the end of the notice period.</li>
         <li><strong>Final billing cycle.</strong> Monthly fees are not pro-rated for partial months unless your agreement says so. You will be billed in full for the billing cycle in which the notice period ends, and we will complete the agreed work for that cycle.</li>
         <li><strong>Work in progress.</strong> Any campaign, build, or task already underway at the cancellation date will be completed or responsibly paused, and the time spent remains payable.</li>
-        <li><strong>Website ownership.</strong> A website delivered under a monthly plan is <?= e(business('site_ownership')) ?>, as set out in our <a href="/terms">Terms of Service</a>.</li>
+        <li><strong>Website ownership.</strong> A website delivered under a monthly plan is <?= e(business('site_ownership')) ?>. When ownership transfers, we send you the website files by email or transfer the relevant accounts to you. If you cancel before 12 monthly payments and choose not to pay the balance, nothing further is owed beyond amounts already due, and your licence to use the website ends at the end of the notice period. See our <a href="/terms">Terms of Service</a>.</li>
         <li><strong>No auto-renewal traps.</strong> After the minimum term, plans and retainers continue month to month until cancelled. We will not lock you into a long-term renewal without your written agreement.</li>
       </ul>
 

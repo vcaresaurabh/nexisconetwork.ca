@@ -37,7 +37,6 @@ if (str_starts_with($uri, '/api/')) {
 
     $api_files = [
         'contact'    => 'api/contact.php',
-        'newsletter' => 'api/newsletter.php',
         'partners'   => 'api/partners.php',
     ];
 
@@ -97,7 +96,7 @@ if (in_array($uri, $gone, true)) {
 $redirects = [
     // Portfolio of stock images removed (pre-appeal fixes, Oct 2026). Bring the
     // page back only with real, client-approved work.
-    '/portfolio' => '/services',
+    '/portfolio' => work_available() ? '/work' : '/services',
 ];
 if (isset($redirects[$uri])) {
     // Keep the query string (e.g. gclid / utm_*) so ad clicks stay attributed.
@@ -124,13 +123,16 @@ $route_map = [
     '/disclaimer'          => 'pages/disclaimer.php',
     '/cancellation-policy' => 'pages/cancellation-policy.php',
     '/opt-in-opt-out'      => 'pages/opt-in-opt-out.php',
-    // Newsletter double opt-in (links from the confirmation / welcome emails; not in the sitemap)
-    '/newsletter/confirm'     => 'pages/newsletter.php',
-    '/newsletter/unsubscribe' => 'pages/newsletter.php',
     // Meta
     '/robots.txt'          => 'robots.php',
     '/sitemap.xml'         => 'sitemap.php',
 ];
+
+// /work is served only when data/work.php holds real, client-approved entries (otherwise it falls through to 404)
+if ($uri === '/work' && work_available()) {
+    require __DIR__ . '/pages/work.php';
+    exit;
+}
 
 // Exact route match
 if (isset($route_map[$uri])) {

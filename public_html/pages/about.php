@@ -311,6 +311,7 @@ require_once __DIR__ . '/../partials/navbar.php';
             ['k' => 'Registration',      'v' => 'Alberta Corporate Access Number ' . e(business('corporate_access_no'))],
             ['k' => 'Director',          'v' => e(business('director'))],
             ['k' => 'Registered office', 'v' => e(business_address(true))],
+            ['k' => 'Team',              'v' => e(business('team_location'))],
             ['k' => 'Service area',      'v' => 'Canada and the US — work is delivered online'],
             ['k' => 'Billing',       'v' => 'USD &amp; CAD'],
             ['k' => 'Governing law', 'v' => 'Province of Alberta, Canada'],

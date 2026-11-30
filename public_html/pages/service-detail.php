@@ -176,6 +176,29 @@ require_once __DIR__ . '/../partials/navbar.php';
   </div>
 </section>
 
+<?php if (($service['slug'] ?? '') === 'digital-marketing'): ?>
+<!-- ── Paid ads: how management works (Google third-party policy — keep accurate, do not remove) ── -->
+<section class="relative section-padding overflow-hidden" style="background:var(--bg-secondary);border-top:1px solid var(--border-subtle)">
+  <div class="relative z-10 container-narrow">
+    <div class="glass rounded-3xl p-8 md:p-10" data-anim="fade-up">
+      <h2 class="text-h2 mb-2">If we manage your paid ads</h2>
+      <p class="text-sm mb-6" style="color:var(--text-secondary)">How ad accounts, ad spend and our fee work when we run Google Ads or other paid campaigns for you.</p>
+      <ul class="space-y-3 text-sm" style="color:var(--text-secondary)">
+        <li><strong style="color:var(--text-primary)">Your accounts.</strong> Each client has its own ad account, opened in the client's business name. You can sign in at any time, and the account stays yours if we stop working together.</li>
+        <li><strong style="color:var(--text-primary)">Ad spend is separate.</strong> The ad platform bills you directly for ad spend. It is never included in a plan price or in our fee.</li>
+        <li><strong style="color:var(--text-primary)">Our fee is shown on its own.</strong> Our management fee appears as a separate line on your invoice, agreed in writing before work starts.</li>
+        <li><strong style="color:var(--text-primary)">Platform numbers, unedited.</strong> Your monthly report shows the cost, clicks and impressions exactly as the ad platform reports them.</li>
+        <li><strong style="color:var(--text-primary)">No guaranteed results.</strong> We do not promise ad positions, clicks, leads or sales.</li>
+      </ul>
+      <p class="text-xs mt-6 leading-relaxed" style="color:var(--text-tertiary)">
+        Google publishes a guide for businesses that use an agency:
+        <a href="https://support.google.com/adspolicy/answer/9457109" rel="noopener" target="_blank" class="underline hover:text-slate-900">Working with a third party</a>.
+      </p>
+    </div>
+  </div>
+</section>
+<?php endif; ?>
+
 <!-- ── FAQ ────────────────────────────────────────────────────────── -->
 <section class="relative section-padding overflow-hidden grain" style="background:var(--bg-primary)">
   <div class="relative z-10 container-narrow">

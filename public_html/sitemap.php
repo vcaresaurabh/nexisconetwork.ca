@@ -24,6 +24,7 @@ $static_urls = [
     ['loc' => $base . '/start-project',       'file' => 'pages/start-project.php',       'priority' => '0.9', 'changefreq' => 'weekly'],
     ['loc' => $base . '/faq',                 'file' => 'pages/faq.php',                 'priority' => '0.7', 'changefreq' => 'monthly'],
     ['loc' => $base . '/partners',            'file' => 'pages/partners.php',            'priority' => '0.6', 'changefreq' => 'monthly'],
+    ...(work_available() ? [['loc' => $base . '/work', 'file' => 'data/work.php', 'priority' => '0.7', 'changefreq' => 'monthly']] : []),
     ['loc' => $base . '/privacy',             'file' => 'pages/privacy.php',             'priority' => '0.3', 'changefreq' => 'yearly'],
     ['loc' => $base . '/terms',               'file' => 'pages/terms.php',               'priority' => '0.3', 'changefreq' => 'yearly'],
     ['loc' => $base . '/refund-policy',       'file' => 'pages/refund-policy.php',       'priority' => '0.2', 'changefreq' => 'yearly'],
