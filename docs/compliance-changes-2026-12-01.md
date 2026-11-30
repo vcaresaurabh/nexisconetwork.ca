@@ -50,3 +50,23 @@ These lines are on the site, so they have to be true for every client:
 8. **Outside footprint.** No Google Business Profile, LinkedIn page or directory listing was found for the business.
    Create real ones and add them to `social_profiles` in `config/business.php`.
 9. **Email address.** `support@` reads like the old IT-repair business; consider `hello@` or `info@` once the mailbox exists.
+
+## Second round — owner's answers (1 December 2026)
+
+| Area | Owner's answer | Change | Files |
+| --- | --- | --- | --- |
+| Cancelling a monthly plan | The client gets full ownership; files are emailed or accounts transferred | Ownership line now says so; Terms and Cancellation Policy add how the handover happens (once amounts already due are paid) | `config/business.php`, `pages/terms.php`, `pages/cancellation-policy.php` |
+| Reply time | 24 hours on working days, not Sunday | `response_time` is now "within 24 hours on working days (Monday to Saturday)"; sentences reworded to fit | `config/business.php`, `pages/contact.php`, `api/contact.php` |
+| Newsletter | Remove it | Footer strip, signup API, confirm/unsubscribe pages and routes removed; policies say no marketing email is sent | `partials/footer.php`, `index.php`, `pages/newsletter.php` (deleted), `api/newsletter.php` (deleted), `pages/opt-in-opt-out.php`, `pages/terms.php`, `pages/privacy.php` |
+| Team location | The team works from the registered office | Shown on About (`team_location`) | `config/business.php`, `pages/about.php` |
+| Plan scope | "Help me decide what it should be" | Every plan reworded to items a small agency can deliver and show. "Enterprise" renamed "Complete". Removed: Custom Enterprise Platform, Priority Support, Custom/Advanced/Performance analytics, Custom UI/UX at $99, Unlimited. Added plan term: exact scope is fixed in the written quote | `data/pricing.php`, `pages/pricing.php`, `data/faqs.php` |
+
+**On the server, delete** `pages/newsletter.php` and `api/newsletter.php` after uploading; they are no longer routed.
+
+### Open decision that matters most: minimum term
+
+Plans that include a website build keep a 1-month minimum, and the client now owns the site on cancellation. A client
+can therefore pay one month ($99–$1,299), receive a finished site and cancel. Pay-monthly website providers normally
+cover this with a 12–24 month minimum term or a setup fee. Recommended: a 12-month minimum on plans that include a
+build, or a stated buy-out fee when cancelling in the first year. Change `min_term` in `config/business.php` and the
+matching lines in the Terms and Cancellation Policy once decided.

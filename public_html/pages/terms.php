@@ -53,7 +53,7 @@ require_once __DIR__ . '/../partials/navbar.php';
 
       <h2>5. Intellectual Property &amp; Ownership</h2>
       <p><strong>One-time project engagements:</strong> subject to <strong>full payment</strong> of all amounts due for a one-time project engagement, ownership of the final deliverables created specifically for you under the Proposal transfers to you on receipt of that payment. Until full payment is received, all deliverables, working files, and associated intellectual property for that project remain the property of Nexisco Network.</p>
-      <p><strong>Websites delivered under a monthly plan:</strong> a website delivered under a monthly plan is <?= e(business('site_ownership')) ?>. The full-payment ownership transfer above applies only to one-time project engagements.</p>
+      <p><strong>Websites delivered under a monthly plan:</strong> a website delivered under a monthly plan is <?= e(business('site_ownership')) ?>. On cancellation, once any amounts already due are paid, we send you the website files by email or transfer the relevant accounts to you. For one-time project engagements, ownership transfers on full payment as set out above.</p>
       <ul>
         <li>Pre-existing materials, frameworks, tools, libraries, and know-how that we owned before or develop outside your engagement remain ours; where these are embedded in a deliverable, you receive a non-exclusive licence to use them as part of that deliverable.</li>
         <li>Third-party assets (such as stock media, fonts, plugins, themes, or platform subscriptions) are licensed under their own terms, and you are responsible for maintaining any required licences after handover.</li>
@@ -98,7 +98,7 @@ require_once __DIR__ . '/../partials/navbar.php';
       <p>If you opt in to receive marketing communications from us by email or SMS, you agree to the following:</p>
       <ul>
         <li><strong>Consent.</strong> We send commercial electronic messages only with your express consent, in line with Canada's Anti-Spam Legislation (CASL) and applicable communication laws in your jurisdiction. We do not sell your contact details, and we do not share them with third parties for their own marketing.</li>
-        <li><strong>What you may receive.</strong> Project updates, invoices, and other transactional messages relating to your engagement, and — where you opt in — newsletters, offers, and agency news.</li>
+        <li><strong>What you may receive.</strong> Project updates, invoices, and other transactional messages relating to your engagement. We do not currently send newsletters or marketing emails; if that changes, we will ask for your consent first.</li>
         <li><strong>Frequency &amp; rates.</strong> Message frequency varies by communication type. For SMS, standard message and data rates may apply depending on your carrier; international rates may differ.</li>
         <li><strong>Opting out.</strong> You can unsubscribe from email at any time using the link in every commercial message, or stop SMS by replying <strong>"STOP"</strong>. For help, reply <strong>"HELP"</strong> or contact us at <a href="<?= e(business_tel_href()) ?>"><?= e(business('phone')) ?></a> or <a href="<?= e(business_mailto()) ?>"><?= e(business('email')) ?></a>. See our <a href="/opt-in-opt-out">Opt-In / Opt-Out</a> page for full details.</li>
       </ul>

@@ -114,6 +114,7 @@ require_once __DIR__ . '/../partials/navbar.php';
     <!-- Plan terms — values come from config/business.php; never retype them here -->
     <?php
     $plan_terms = [
+      ['k' => 'Exact scope',       'v' => 'Pages, update allowances and timelines are fixed in your written quote before you pay'],
       ['k' => 'Minimum term',      'v' => ucfirst(business('min_term'))],
       ['k' => 'Cancellation',      'v' => ucfirst(business('cancellation_notice')) . '\' written notice'],
       ['k' => 'Website ownership', 'v' => ucfirst(business('site_ownership'))],
@@ -159,11 +160,11 @@ require_once __DIR__ . '/../partials/navbar.php';
       <?php
       $pricing_faqs = [
         ['q' => 'What\'s included in the Starter plan?',
-         'a' => 'The Starter plan includes a responsive 5-page website with custom UI/UX design, basic SEO setup, contact-form integration, and full mobile optimization — everything a new business needs to launch a professional presence.'],
+         'a' => 'A 5-page website built from our design templates in your branding, with a mobile-friendly layout, a contact form, basic SEO setup, and small content updates each month. The exact pages and update allowance are listed in your written quote.'],
         ['q' => 'Can I upgrade my plan later?',
          'a' => 'Yes. You can move up to a higher plan at any time as your business grows, and we\'ll carry your work forward. Upgrades take effect from your next billing cycle.'],
         ['q' => 'Do you offer custom pricing for large projects?',
-         'a' => 'Absolutely. For enterprise platforms, multi-site builds, or full marketing programs, we provide tailored quotes. Tell us your goals on the Start a Project page and we\'ll scope it for you.'],
+         'a' => 'Yes. For larger builds, multi-site projects, or full marketing programs, we provide tailored quotes. Tell us your goals on the Start a Project page and we\'ll scope it for you.'],
         ['q' => 'Are there any hidden fees?',
          'a' => 'No. Your plan or proposal lists exactly what\'s included and what it costs. Any optional add-ons or third-party costs (ad spend, premium apps, stock assets) are agreed in advance.'],
         ['q' => 'Which currencies do you accept?',

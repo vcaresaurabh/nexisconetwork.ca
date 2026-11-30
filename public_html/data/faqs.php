@@ -55,7 +55,7 @@ $FAQS = [
       ['q' => 'How do payments and deposits work?',
        'a' => 'Projects are typically billed with an upfront deposit and milestone payments; monthly plans are billed each cycle. Full terms — including deposits, milestones, and invoicing — are in our Terms of Service and Refund Policy.'],
       ['q' => 'Can I get a custom quote for a large project?',
-       'a' => 'Absolutely. For enterprise platforms, multi-site builds, or full marketing programs, contact us for a tailored quote in USD or CAD.'],
+       'a' => 'Yes. For larger builds, multi-site projects, or full marketing programs, contact us for a tailored quote in USD or CAD.'],
     ],
   ],
   [

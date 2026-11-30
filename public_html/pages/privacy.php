@@ -46,7 +46,7 @@ require_once __DIR__ . '/../partials/navbar.php';
         <li>Provide and improve our web development, digital marketing, and ecommerce development services</li>
         <li>Respond to free-quote requests and manage client projects from kickoff to delivery</li>
         <li>Send transactional emails such as proposals, invoices, and project updates</li>
-        <li>Send commercial electronic messages (newsletters, promotions) — only with your express opt-in consent under Canada's Anti-Spam Legislation (CASL)</li>
+        <li>Send commercial electronic messages — only with your express opt-in consent under Canada's Anti-Spam Legislation (CASL). We do not currently send newsletters or marketing emails</li>
         <li>Comply with legal, tax, and accounting obligations</li>
         <li>Detect, prevent, and respond to fraud and protect the integrity of our systems</li>
       </ul>

@@ -24,8 +24,8 @@ require_once __DIR__ . '/../partials/navbar.php';
     <div class="label-tag mb-4" data-anim="fade-up">Contact</div>
     <h1 class="text-display mb-4 max-w-2xl" data-split="words">Let's talk growth.</h1>
     <p class="text-xl max-w-xl" style="color:var(--text-secondary)" data-anim="fade-up">
-      Questions, quotes, or advice on web, marketing, or ecommerce — we respond <?= e(business('response_time')) ?>
-      during business hours (<?= e(business('hours')) ?>). We serve <?= e(business('service_area')) ?>, and work is
+      Questions, quotes, or advice on web, marketing, or ecommerce — we reply <?= e(business('response_time')) ?>.
+      Our hours are <?= e(business('hours')) ?>. We serve <?= e(business('service_area')) ?>, and work is
       delivered online. Payments accepted in USD and CAD.
     </p>
   </div>
@@ -87,7 +87,7 @@ require_once __DIR__ . '/../partials/navbar.php';
       <div class="lg:col-span-3">
         <div class="glass rounded-3xl p-8 md:p-10">
           <h2 class="text-h2 mb-2">Send us a message</h2>
-          <p class="text-sm mb-8" style="color:var(--text-secondary)">We'll get back to you <?= e(business('response_time')) ?> during business hours.</p>
+          <p class="text-sm mb-8" style="color:var(--text-secondary)">We'll get back to you <?= e(business('response_time')) ?>.</p>
 
           <form id="contact-form" novalidate class="space-y-5">
             <?= csrf_field() ?>

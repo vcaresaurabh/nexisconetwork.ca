@@ -463,8 +463,8 @@ suspended under the **Unacceptable Business Practices** policy, so these rules o
    `npm run build`). It must exit 0. Add an allowlist entry only with a comment explaining why.
 8. **Forms never fake success.** A form may say "received" only if the submission was emailed (`send_mail()` returned
    true) or stored (`db_run()` succeeded); otherwise it returns an error that gives the email address and phone number.
-   Don't promise a reply time unless the message was emailed. The newsletter is double opt-in: consent is recorded only
-   when the emailed confirmation link is used, and every email carries a working unsubscribe link.
+   Don't promise a reply time unless the message was emailed. There is no newsletter (removed 1 Dec 2026 at the owner's
+   request); do not add a signup, or mention one, unless the owner asks and a newsletter is really being sent.
 
 9. **Paid-ads management follows Google's third-party policy.** Keep the "Working with a third party" link in the footer
    and the "If we manage your paid ads" block on the Digital Marketing page, and keep them true: one ad account per

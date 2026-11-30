@@ -1,7 +1,7 @@
 <?php
 /**
  * Nexisco Network — Footer
- * Newsletter (CASL consent) + business block + trust badges + link columns
+ * Business block + trust badges + link columns
  */
 ?>
 
@@ -27,53 +27,6 @@
   <div class="bg-grid" style="position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0.6" aria-hidden="true"></div>
 
   <div class="relative z-10">
-
-    <!-- ── Newsletter Strip ─────────────────────────────────── -->
-    <div style="border-top:1px solid var(--border-subtle);border-bottom:1px solid var(--border-subtle)">
-      <div class="container-wide py-10">
-        <div class="grid md:grid-cols-2 gap-8 items-start">
-          <div>
-            <h3 class="text-lg font-semibold mb-1">Grow with us</h3>
-            <p class="text-sm" style="color:var(--text-secondary)">
-              Web, marketing, and ecommerce insights — straight to your inbox. No spam; unsubscribe anytime.
-            </p>
-          </div>
-
-          <?php if (newsletter_available()): /* double opt-in needs the database and email */ ?>
-          <form data-newsletter-form class="w-full md:max-w-[520px] md:ml-auto" novalidate>
-            <?= csrf_field() ?>
-            <!-- Honeypot -->
-            <input type="text" name="website" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <input type="hidden" name="casl_consent" value="1">
-
-            <div class="flex flex-col sm:flex-row gap-3">
-              <div class="flex-1 min-w-0">
-                <label for="newsletter-email" class="sr-only">Email address</label>
-                <input type="email" id="newsletter-email" name="email"
-                       class="form-input"
-                       placeholder="you@company.com"
-                       required autocomplete="email">
-              </div>
-              <button type="submit" class="btn btn-primary whitespace-nowrap">Subscribe</button>
-            </div>
-
-            <p class="text-xs mt-3" style="color:var(--text-tertiary)">
-              By subscribing you expressly consent to receive commercial electronic messages from
-              <?= e(business('legal_name')) ?> We'll email you a link to confirm first. You may unsubscribe at any time.
-              <a href="/privacy" class="underline hover:text-slate-900">Privacy Policy</a>.
-            </p>
-            <p data-form-msg class="text-sm mt-2" aria-live="polite"></p>
-          </form>
-          <?php else: ?>
-          <p class="text-sm w-full md:max-w-[520px] md:ml-auto" style="color:var(--text-secondary)">
-            To get these updates by email, write to
-            <a href="<?= e(business_mailto() . '?subject=Subscribe') ?>" class="underline hover:text-slate-900"><?= e(business('email')) ?></a>
-            with “Subscribe” in the subject.
-          </p>
-          <?php endif; ?>
-        </div>
-      </div>
-    </div>
 
     <!-- ── Main Footer Grid ─────────────────────────────────── -->
     <div class="container-wide py-16">

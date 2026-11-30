@@ -37,7 +37,6 @@ if (str_starts_with($uri, '/api/')) {
 
     $api_files = [
         'contact'    => 'api/contact.php',
-        'newsletter' => 'api/newsletter.php',
         'partners'   => 'api/partners.php',
     ];
 
@@ -124,9 +123,6 @@ $route_map = [
     '/disclaimer'          => 'pages/disclaimer.php',
     '/cancellation-policy' => 'pages/cancellation-policy.php',
     '/opt-in-opt-out'      => 'pages/opt-in-opt-out.php',
-    // Newsletter double opt-in (links from the confirmation / welcome emails; not in the sitemap)
-    '/newsletter/confirm'     => 'pages/newsletter.php',
-    '/newsletter/unsubscribe' => 'pages/newsletter.php',
     // Meta
     '/robots.txt'          => 'robots.php',
     '/sitemap.xml'         => 'sitemap.php',

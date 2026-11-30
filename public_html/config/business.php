@@ -38,12 +38,14 @@ return [
     'director'          => 'Aman Deshwal',
     'director_title'    => 'Director',
     'director_linkedin' => null, // no public profile — leave null so no link renders
+    // Owner-confirmed (1 Dec 2026): the team works from the registered office. Change this line if that changes.
+    'team_location'     => 'Our team works from our registered office in Edmonton, Alberta',
 
     /* ── Contact ─────────────────────────────────────────────── */
     'phone'         => '+1 (888) 909-9466',
     'phone_e164'    => '+18889099466',
     'email'         => 'support@nexisconetwork.ca',
-    'response_time' => 'within 1 hour',
+    'response_time' => 'within 24 hours on working days (Monday to Saturday)',
 
     /* ── Hours (Mountain Time) ───────────────────────────────── */
     'hours'           => 'Mon–Sat 9:00 am – 6:00 pm MT',
@@ -62,7 +64,7 @@ return [
     /* ── Monthly plan terms (shown on /pricing; Terms & policies must agree) ── */
     'min_term'            => '1 month',
     'cancellation_notice' => '14 days',
-    'site_ownership'      => 'owned by Nexisco Network Inc., with all content and code licensed to the client on completion',
+    'site_ownership'      => 'owned by Nexisco Network Inc. and licensed to you while the plan is active; if you cancel, full ownership of the website, its content and its code transfers to you',
     'setup_fee'           => 'none',
 
     /* ── Privacy (PIPEDA accountability) ─────────────────────── */
