@@ -254,6 +254,11 @@
     overflow: hidden;
   }
 
+  /* The closed mobile menu sits off-screen to the right; without this the page can slide sideways on phones. */
+  html {
+    overflow-x: clip;
+  }
+
   body {
     background-color: var(--bg-primary);
     color: var(--text-primary);

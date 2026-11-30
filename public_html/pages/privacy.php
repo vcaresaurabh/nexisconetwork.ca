@@ -3,7 +3,7 @@ require_once __DIR__ . '/../includes/helpers.php';
 $page_title       = 'Privacy Policy | Nexisco Network';
 $page_description = 'Privacy policy for Nexisco Network, an ' . business('positioning') . '. How we collect, use, and protect your personal information under Canada\'s PIPEDA and Alberta PIPA, with GDPR-style rights for international visitors.';
 $page_canonical   = 'https://nexisconetwork.ca/privacy';
-$last_updated     = 'October 20, 2026';
+$last_updated     = 'December 1, 2026';
 $privacy_contact  = business('privacy_contact');
 $privacy_email    = $privacy_contact['email'];
 require_once __DIR__ . '/../partials/head.php';
@@ -35,7 +35,8 @@ require_once __DIR__ . '/../partials/navbar.php';
         <li><strong>Communications:</strong> emails, messages, proposals, and project correspondence</li>
         <li><strong>Payment information:</strong> processed by PCI-compliant third-party payment processors in USD or CAD; we do not store full card numbers</li>
         <li><strong>Technical and log data:</strong> IP address, browser type, device type, referring pages, and pages visited (via server logs)</li>
-        <li><strong>Analytics data:</strong> aggregated usage and traffic insights, collected only if we enable an analytics tool on the site (none is enabled today), as described in our <a href="/cookie-policy">Cookie Policy</a></li>
+        <li><strong>Analytics data:</strong> aggregated usage and traffic insights, collected only if we enable an analytics tool of our own on the site (we have not enabled one today), as described in our <a href="/cookie-policy">Cookie Policy</a></li>
+        <li><strong>Technical data sent to providers that help deliver the site:</strong> when a page loads, your browser requests fonts from Google Fonts, scripts from the jsDelivr network and background images from Unsplash, and our hosting provider, GoDaddy, loads its own traffic-measurement script. Each of these providers receives your IP address and browser details in order to deliver its files. We do not use them to identify you or to build advertising profiles</li>
         <li><strong>Cookie data:</strong> small identifiers stored in your browser, as described in our <a href="/cookie-policy">Cookie Policy</a></li>
       </ul>
 

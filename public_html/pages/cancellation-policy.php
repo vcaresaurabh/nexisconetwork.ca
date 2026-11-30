@@ -3,7 +3,7 @@ require_once __DIR__ . '/../includes/helpers.php';
 $page_title       = 'Cancellation Policy | Nexisco Network';
 $page_description = 'How to cancel a project engagement or monthly retainer with Nexisco Network, an ' . business('positioning') . '. Notice periods, fees for work in progress, deposits, and how cancellation relates to refunds.';
 $page_canonical   = 'https://nexisconetwork.ca/cancellation-policy';
-$last_updated     = 'October 20, 2026';
+$last_updated     = 'December 1, 2026';
 require_once __DIR__ . '/../partials/head.php';
 require_once __DIR__ . '/../partials/navbar.php';
 ?>

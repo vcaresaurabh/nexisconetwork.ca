@@ -62,7 +62,7 @@ return [
     /* ── Monthly plan terms (shown on /pricing; Terms & policies must agree) ── */
     'min_term'            => '1 month',
     'cancellation_notice' => '14 days',
-    'site_ownership'      => 'owned by nexisconetwork.ca, with all content and code licensed to the client on completion',
+    'site_ownership'      => 'owned by Nexisco Network Inc., with all content and code licensed to the client on completion',
     'setup_fee'           => 'none',
 
     /* ── Privacy (PIPEDA accountability) ─────────────────────── */

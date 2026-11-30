@@ -3,7 +3,7 @@ require_once __DIR__ . '/../includes/helpers.php';
 $page_title       = 'Terms of Service | Nexisco Network';
 $page_description = 'Terms of Service for Nexisco Network, an ' . business('positioning') . ', offering web development, digital marketing, and ecommerce development. Governing law: Province of Alberta, Canada.';
 $page_canonical   = 'https://nexisconetwork.ca/terms';
-$last_updated     = 'October 20, 2026';
+$last_updated     = 'December 1, 2026';
 require_once __DIR__ . '/../partials/head.php';
 require_once __DIR__ . '/../partials/navbar.php';
 ?>

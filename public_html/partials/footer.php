@@ -134,6 +134,9 @@
           <ul class="space-y-2.5 text-sm" style="color:var(--text-secondary)">
             <li><a href="/about"         class="hover:text-slate-900 transition-colors">About Us</a></li>
             <li><a href="/pricing"       class="hover:text-slate-900 transition-colors">Pricing</a></li>
+            <?php if (work_available()): /* shown only when data/work.php has real, client-approved entries */ ?>
+            <li><a href="/work"          class="hover:text-slate-900 transition-colors">Our Work</a></li>
+            <?php endif; ?>
             <li><a href="/partners"      class="hover:text-slate-900 transition-colors">Partner Program</a></li>
             <li><a href="/faq"           class="hover:text-slate-900 transition-colors">FAQ</a></li>
             <li><a href="/contact"       class="hover:text-slate-900 transition-colors">Contact</a></li>
@@ -151,6 +154,8 @@
             <li><a href="/cookie-policy"       class="hover:text-slate-900 transition-colors">Cookie Policy</a></li>
             <li><a href="/disclaimer"          class="hover:text-slate-900 transition-colors">Disclaimer</a></li>
             <li><a href="/opt-in-opt-out"      class="hover:text-slate-900 transition-colors">Opt-In / Opt-Out</a></li>
+            <?php /* Required by Google's third-party policy for anyone who manages Google Ads for clients. Do not remove. */ ?>
+            <li><a href="https://support.google.com/adspolicy/answer/9457109" rel="noopener" target="_blank" class="hover:text-slate-900 transition-colors">Working with a third party (Google&rsquo;s guide)</a></li>
           </ul>
         </div>
       </div>

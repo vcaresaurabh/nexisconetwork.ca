@@ -83,7 +83,7 @@ $FAQS = [
       ['q' => 'Which marketing channels do you cover?',
        'a' => 'SEO, Google Ads / PPC, paid social, social media management, email marketing and automation, content marketing, conversion-rate optimization, and video ads — chosen based on where your audience converts.'],
       ['q' => 'How do you report on performance?',
-       'a' => 'You receive a live analytics dashboard plus a plain-English monthly report covering spend, results, and what we are changing next. No vanity metrics.'],
+       'a' => 'Your analytics and ad accounts are set up in your name, so you can sign in and see the numbers yourself at any time. You also receive a plain-English monthly report covering spend, results, and what we are changing next. No vanity metrics.'],
       ['q' => 'How quickly will I see marketing results?',
        'a' => 'Paid ads can drive traffic within days; SEO and content usually take 3–6 months to show measurable movement. We set realistic, channel-specific expectations in your strategy.'],
     ],

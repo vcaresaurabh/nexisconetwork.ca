@@ -118,6 +118,8 @@ require_once __DIR__ . '/../partials/navbar.php';
       ['k' => 'Cancellation',      'v' => ucfirst(business('cancellation_notice')) . '\' written notice'],
       ['k' => 'Website ownership', 'v' => ucfirst(business('site_ownership'))],
       ['k' => 'Setup fee',         'v' => ucfirst(business('setup_fee'))],
+      ['k' => 'Ad spend',          'v' => 'Not included in any plan. You pay it directly to Google, Meta or the other ad platform'],
+      ['k' => 'Ad accounts',       'v' => 'Opened in your business\'s name. You can sign in at any time and you keep them if you cancel'],
       ['k' => 'Taxes',             'v' => 'Added where required'],
       ['k' => 'Invoices',          'v' => 'Issued in USD or CAD'],
     ];

@@ -97,7 +97,7 @@ if (in_array($uri, $gone, true)) {
 $redirects = [
     // Portfolio of stock images removed (pre-appeal fixes, Oct 2026). Bring the
     // page back only with real, client-approved work.
-    '/portfolio' => '/services',
+    '/portfolio' => work_available() ? '/work' : '/services',
 ];
 if (isset($redirects[$uri])) {
     // Keep the query string (e.g. gclid / utm_*) so ad clicks stay attributed.
@@ -131,6 +131,12 @@ $route_map = [
     '/robots.txt'          => 'robots.php',
     '/sitemap.xml'         => 'sitemap.php',
 ];
+
+// /work is served only when data/work.php holds real, client-approved entries (otherwise it falls through to 404)
+if ($uri === '/work' && work_available()) {
+    require __DIR__ . '/pages/work.php';
+    exit;
+}
 
 // Exact route match
 if (isset($route_map[$uri])) {

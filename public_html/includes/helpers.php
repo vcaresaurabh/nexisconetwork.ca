@@ -219,3 +219,6 @@ function dd(mixed ...$vars): never {
     echo '</pre>';
     exit;
 }
+
+/* ── Client work (portfolio) — real, client-approved entries only; see data/work.php ── */
+require_once __DIR__ . '/../data/work.php';

@@ -333,7 +333,7 @@ require_once __DIR__ . '/../partials/navbar.php';
           ['icon' => '📝', 'title' => 'Fixed Written Quotes',       'desc' => 'Scope, timeline and price are agreed in writing before work starts.'],
           ['icon' => '🎯', 'title' => 'Conversion-Focused Design',  'desc' => 'Every page and campaign is built to drive a measurable business outcome.'],
           ['icon' => '📊', 'title' => 'Data-Driven Marketing',      'desc' => 'We test, measure, and explain every change in a plain-English monthly report.'],
-          ['icon' => '📈', 'title' => 'Transparent Reporting',      'desc' => 'Live dashboards and plain-English monthly reports — no vanity metrics.'],
+          ['icon' => '📈', 'title' => 'Transparent Reporting',      'desc' => 'Your own analytics and ad accounts, plus plain-English monthly reports — no vanity metrics.'],
           ['icon' => '💻', 'title' => 'Remote Delivery',           'desc' => 'Work is delivered online for businesses in Canada and the US.'],
           ['icon' => '🤝', 'title' => 'One Point of Contact',       'desc' => 'One point of contact from quote to launch, so you always know who to ask.'],
         ];

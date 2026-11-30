@@ -453,7 +453,8 @@ suspended under the **Unacceptable Business Practices** policy, so these rules o
    approval at each stage, plain-English monthly reports, one point of contact), not outcomes we can't prove.
 3. **No stock images presented as staff, the team, the office or client work.** Decorative images get `alt=""`; content
    images get a neutral, literal description. A director photo only if it's a real photo of the director.
-4. **A portfolio only with real, client-approved work.** `/portfolio` currently 301-redirects to `/services`.
+4. **A portfolio only with real, client-approved work.** Entries live in `public_html/data/work.php` (rules are in that
+   file). While the list is empty, `/work` returns 404, nothing links to it and `/portfolio` 301-redirects to `/services`.
 5. **Hours are in Mountain Time** (`business('hours')`). Never Pacific Time.
 6. **No content that varies by visitor.** No IP, ASN, country, Tor, user-agent or referrer checks; no bot blocking or
    cloaking; no geo-redirects; no popups on load. Google's crawlers and reviewers must see exactly what customers see.
@@ -464,6 +465,13 @@ suspended under the **Unacceptable Business Practices** policy, so these rules o
    true) or stored (`db_run()` succeeded); otherwise it returns an error that gives the email address and phone number.
    Don't promise a reply time unless the message was emailed. The newsletter is double opt-in: consent is recorded only
    when the emailed confirmation link is used, and every email carries a working unsubscribe link.
+
+9. **Paid-ads management follows Google's third-party policy.** Keep the "Working with a third party" link in the footer
+   and the "If we manage your paid ads" block on the Digital Marketing page, and keep them true: one ad account per
+   client in the client's name, ad spend billed by the platform, our fee as its own invoice line, platform numbers
+   reported unchanged. Never say ad spend is included in a plan.
+10. **Promise only what every client can check.** No "live dashboards", response-time or turnaround promises, or plan
+    items (for example "Priority Support") unless the business delivers them to every client and can show it.
 
 ---
 
