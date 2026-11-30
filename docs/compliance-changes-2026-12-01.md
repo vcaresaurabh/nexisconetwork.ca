@@ -63,10 +63,16 @@ These lines are on the site, so they have to be true for every client:
 
 **On the server, delete** `pages/newsletter.php` and `api/newsletter.php` after uploading; they are no longer routed.
 
-### Open decision that matters most: minimum term
+### Decided: no lock-in, ownership after 12 payments or a buy-out
 
-Plans that include a website build keep a 1-month minimum, and the client now owns the site on cancellation. A client
-can therefore pay one month ($99–$1,299), receive a finished site and cancel. Pay-monthly website providers normally
-cover this with a 12–24 month minimum term or a setup fee. Recommended: a 12-month minimum on plans that include a
-build, or a stated buy-out fee when cancelling in the first year. Change `min_term` in `config/business.php` and the
-matching lines in the Terms and Cancellation Policy once decided.
+The owner asked for the option that is both compliant and normal in the market. Pay-monthly website providers usually
+use a 12–24 month minimum term. This site uses the client-friendlier form of the same protection:
+
+- A client can cancel a monthly plan at any time with 14 days' written notice. There is no cancellation penalty.
+- Full ownership of the website, content and code transfers after 12 monthly payments, or earlier if the client pays
+  the balance of those 12 months.
+- A client who cancels earlier and chooses not to pay the balance owes nothing more; the licence to use the website
+  ends at the end of the notice period.
+
+This is stated on the Pricing page (plan terms), in the Terms of Service (section 5) and in the Cancellation Policy
+(section 4). The wording lives in `site_ownership` in `config/business.php`.

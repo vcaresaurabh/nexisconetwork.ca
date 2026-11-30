@@ -64,7 +64,8 @@ return [
     /* ── Monthly plan terms (shown on /pricing; Terms & policies must agree) ── */
     'min_term'            => '1 month',
     'cancellation_notice' => '14 days',
-    'site_ownership'      => 'owned by Nexisco Network Inc. and licensed to you while the plan is active; if you cancel, full ownership of the website, its content and its code transfers to you',
+    // Owner decision (1 Dec 2026): no lock-in. The client can cancel at any time; ownership vests after 12 payments or a buy-out.
+    'site_ownership'      => 'owned by Nexisco Network Inc. and licensed to you while the plan is active; full ownership of the website, its content and its code transfers to you after 12 monthly payments, or earlier if you pay the balance of those 12 months',
     'setup_fee'           => 'none',
 
     /* ── Privacy (PIPEDA accountability) ─────────────────────── */

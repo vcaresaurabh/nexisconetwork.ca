@@ -118,6 +118,7 @@ require_once __DIR__ . '/../partials/navbar.php';
       ['k' => 'Minimum term',      'v' => ucfirst(business('min_term'))],
       ['k' => 'Cancellation',      'v' => ucfirst(business('cancellation_notice')) . '\' written notice'],
       ['k' => 'Website ownership', 'v' => ucfirst(business('site_ownership'))],
+      ['k' => 'Cancelling in the first 12 months', 'v' => 'No penalty and no lock-in. Either pay the balance of the 12 months and keep the website, or pay nothing more and your licence to use it ends'],
       ['k' => 'Setup fee',         'v' => ucfirst(business('setup_fee'))],
       ['k' => 'Ad spend',          'v' => 'Not included in any plan. You pay it directly to Google, Meta or the other ad platform'],
       ['k' => 'Ad accounts',       'v' => 'Opened in your business\'s name. You can sign in at any time and you keep them if you cancel'],
